@@ -4,20 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useUser, useClerk } from "@clerk/nextjs";
-import { Lora, Plus_Jakarta_Sans } from "next/font/google";
-
-const lora = Lora({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  display: "swap",
-});
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
-
+import { lora, plusJakartaSans } from "@/lib/fonts";
 export default function Header() {
   const pathname = usePathname();
   const [showUserMenu, setShowUserMenu] = useState(false);
