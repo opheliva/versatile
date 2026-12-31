@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useUser } from "@clerk/nextjs";
-import { Lora, Plus_Jakarta_Sans } from "@/lib/fonts";
+import { lora, plusJakartaSans } from "@/lib/fonts";
 
 const features = [
   {
