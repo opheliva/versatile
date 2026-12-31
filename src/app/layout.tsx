@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+// @ts-ignore - Next.js supplies this side-effect CSS import at build time.
 import "./globals.css";
 import Header from '@/components/Header';
 import { ClerkProvider } from "@clerk/nextjs";
