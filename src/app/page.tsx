@@ -141,29 +141,37 @@ export default function HomePage() {
         </section>
       </main>
 
-      {/* Minimal Footer */}
+{/* Minimal Footer */}
       <footer className="border-t border-black/10 bg-[#fbf7f0]">
         <div className="mx-auto flex max-w-7xl flex-col sm:flex-row items-center justify-between gap-3 px-5 sm:px-8 py-6 text-sm text-[#525252]">
           <p>© 2025 1% Better. Built with ❤️ by Vy Phuong Trieu</p>
-          <a
-            href="mailto:zhaoweipv@gmail.com"
-            className="inline-flex items-center gap-2 font-medium text-[#141414] transition-colors hover:text-[#98302d]"
-          >
-            <svg
-              className="h-4 w-4"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
+          <div className="flex items-center gap-5">
+            <a
+              href="mailto:zhaoweipv@gmail.com"
+              className="inline-flex items-center gap-2 font-medium text-[#141414] transition-colors hover:text-[#98302d]"
             >
-              <rect x="2" y="4" width="20" height="16" rx="2" />
-              <path d="m22 7-10 6L2 7" />
-            </svg>
-            <span>Contact</span>
-          </a>
+              <svg
+                className="h-4 w-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-10 6L2 7" />
+              </svg>
+              <span>Contact</span>
+            </a>
+            <Link
+              href="/about"
+              className="font-medium text-[#141414] transition-colors hover:text-[#98302d]"
+            >
+              About me
+            </Link>
+          </div>
         </div>
       </footer>
     </div>
