@@ -46,6 +46,7 @@ const TOC_ITEMS: TocItem[] = [
 ];
 
 const SLIDE_GALLERY: SlideItem[] = [
+  { page: 1, title: "Reported Speech", src: "/reported-speech/1.png" },
   { page: 3, title: "Why Reported Speech", src: "/reported-speech/3.png" },
   { page: 4, title: "Steps Overview", src: "/reported-speech/4.png" },
   { page: 5, title: "Tense Backshift Chart", src: "/reported-speech/5.png" },

@@ -68,7 +68,7 @@ const GRAMMAR_TOPICS: GrammarTopic[] = [
     subtitle: "Agent vs. receiver focus across tenses and formal structures.",
     href: "/grammar/passive-voice",
     thumbnailSrc: "/thumbnail/passive-voice.png",
-    slidesLabel: "44 slides",
+    slidesLabel: "43 slides",
     status: "Ready",
     canvaUrl: "https://canva.link/yv3m6ypop7f3tpx",
   },
