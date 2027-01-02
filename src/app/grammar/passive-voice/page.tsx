@@ -69,7 +69,7 @@ const TOC_ITEMS: TocItem[] = [
   { id: "reporting-past-perfect", label: "Past Perfect (Type 2)", level: 1 },
   { id: "reporting-future-simple", label: "Future Simple (Type 2)", level: 1 },
   { id: "summary-sheet", label: "Summary Sheet", level: 0 },
-  { id: "mixed-test", label: "Mixed Test (40 Questions)", level: 0 },
+  { id: "mixed-test", label: "Mixed Test", level: 0 },
 ];
 
 const SLIDE_GALLERY: SlideItem[] = [
