@@ -34,7 +34,7 @@ type SlideItem = {
   practiceLabel?: string;
 };
 
-const CANVA_RELATIVE_CLAUSES_URL = "#"; // TODO: Dán link Canva deck Relative Pronouns & Adverbs vào đây
+const CANVA_RELATIVE_CLAUSES_URL = "https://canva.link/msnz2nspgo7znlg";
 
 const TOC_ITEMS: TocItem[] = [
   { id: "overview", label: "Clauses & Overview", level: 0 },
